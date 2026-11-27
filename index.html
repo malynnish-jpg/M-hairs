@@ -3,91 +3,253 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>YourStartup</title>
-  <meta name="description" content="A student startup prototype for BSAD 281.">
+  <meta name="description" content="Find a hairstylist who understands your texture, your style, and your needs with Me-Hairs.">
+  <meta name="theme-color" content="#f8f5f0">
+  <title>Me-Hairs | Find your hair person</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
-  <!-- =========================================================
-       HEADER: logo text + navigation.
-       Each link points to a "view" further down the page (#home, #explore, #about).
-       ========================================================= -->
   <header class="site-header">
-    <a class="brand" href="#home" id="brand-name">YourStartup</a>
-    <nav aria-label="Main">
+    <a class="brand" href="#home" id="brand-name" aria-label="Me-Hairs home">
+      <span class="brand-mark" aria-hidden="true">M</span>
+      <span>Me-Hairs</span>
+    </a>
+    <nav aria-label="Main navigation">
       <a href="#home">Home</a>
-      <a href="#explore">Explore</a>
-      <a href="#about">About</a>
+      <a href="#explore">Find a stylist</a>
+      <a href="#about">Our story</a>
     </nav>
+    <a class="header-cta" href="#explore">Find your stylist <span aria-hidden="true">↗</span></a>
   </header>
 
   <main>
-
-    <!-- =======================================================
-         VIEW 1: HOME — what you do, for whom, and why it matters.
-         ======================================================= -->
     <section id="home" data-view>
       <div class="hero">
-        <p class="eyebrow">Prototype</p>
-        <h1 id="tagline">One sentence that says what your startup does.</h1>
-        <p class="lead" id="pitch">
-          Who is your customer, what problem do they have, and why is your
-          solution better than what they use today?
-        </p>
-        <a class="button" href="#explore">See it in action</a>
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> Your hair. Your people.</p>
+          <h1>Good hair days start with <em>the right hands.</em></h1>
+          <p class="lead">Discover hairstylists who understand your texture, your style, and what makes you feel like you.</p>
+          <form class="hero-search" id="hero-search-form">
+            <label class="hero-search-query">
+              <span>What are you looking for?</span>
+              <input id="hero-query" type="search" placeholder="Try “knotless braids”">
+            </label>
+            <label>
+              <span>Your hair type</span>
+              <select id="hero-hair-type">
+                <option value="">Any hair type</option>
+                <option value="3A">3A</option>
+                <option value="3B">3B</option>
+                <option value="3C">3C</option>
+                <option value="4A">4A</option>
+                <option value="4B">4B</option>
+                <option value="4C">4C</option>
+              </select>
+            </label>
+            <label>
+              <span>Where?</span>
+              <input id="hero-location" type="text" placeholder="City or neighbourhood">
+            </label>
+            <label class="hero-budget">
+              <span>Budget</span>
+              <select id="hero-budget">
+                <option value="">Any price</option>
+                <option value="100">Up to $100</option>
+                <option value="150">Up to $150</option>
+                <option value="200">Up to $200</option>
+                <option value="250">Up to $250</option>
+              </select>
+            </label>
+            <button type="submit" class="search-submit" aria-label="Search for a hairstylist">⌕</button>
+          </form>
+          <p class="trust-note"><span aria-hidden="true">✦</span> A more thoughtful way to find your next stylist.</p>
+        </div>
+        <div class="hero-art" aria-label="Illustration of a happy client with natural curls" role="img">
+          <div class="sun-disc"></div>
+          <div class="art-sparkle sparkle-one">✳</div>
+          <div class="art-sparkle sparkle-two">✦</div>
+          <div class="portrait">
+            <div class="portrait-hair"></div>
+            <div class="portrait-face">
+              <span class="portrait-eye"></span>
+              <span class="portrait-smile"></span>
+            </div>
+            <div class="portrait-neck"></div>
+            <div class="portrait-top"></div>
+          </div>
+          <div class="art-caption">
+            <span class="caption-icon">♡</span>
+            <span><strong>Hair care, with care.</strong><small>Made for every texture.</small></span>
+          </div>
+          <span class="art-sticker">TEXTURE<br>IS BEAUTY</span>
+        </div>
       </div>
 
-      <div class="steps">
-        <div class="card">
-          <h2>1. Step one</h2>
-          <p>Describe the first thing a customer does.</p>
+      <section class="how-it-works" aria-labelledby="how-heading">
+        <div class="section-intro">
+          <p class="eyebrow">A better match, made simple</p>
+          <h2 id="how-heading">Your next great hair day is closer than you think.</h2>
         </div>
-        <div class="card">
-          <h2>2. Step two</h2>
-          <p>Describe what happens next.</p>
+        <div class="steps">
+          <article class="step-card">
+            <span class="step-number">01</span>
+            <span class="step-icon" aria-hidden="true">⌕</span>
+            <h3>Tell us what you want</h3>
+            <p>Search by your style, hair type, location, and budget.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-number">02</span>
+            <span class="step-icon" aria-hidden="true">✳</span>
+            <h3>Meet your kind of stylist</h3>
+            <p>Explore real-feeling profiles, specialties, and services.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-number">03</span>
+            <span class="step-icon" aria-hidden="true">♡</span>
+            <h3>Reach out with confidence</h3>
+            <p>Send a request to start a conversation about your look.</p>
+          </article>
         </div>
-        <div class="card">
-          <h2>3. Step three</h2>
-          <p>Describe the result the customer gets.</p>
+      </section>
+
+      <section class="featured-stylists" aria-labelledby="featured-stylists-heading">
+        <div class="section-intro">
+          <p class="eyebrow">Meet your local hair artists</p>
+          <h2 id="featured-stylists-heading">A few stylists to get you started.</h2>
         </div>
-      </div>
+        <div class="stylist-grid" id="featured-stylist-grid"></div>
+      </section>
+
+      <section class="home-feature" aria-label="Explore hairstylists">
+        <div>
+          <p class="eyebrow">A chair where you can feel at home</p>
+          <h2>Your texture deserves a stylist who gets it.</h2>
+          <p>From coils and curls to locs, braids, and silk presses, find artists who celebrate the beauty and care your hair deserves.</p>
+        </div>
+        <a class="button button-light" href="#explore">Meet the stylists <span aria-hidden="true">→</span></a>
+      </section>
     </section>
 
-    <!-- =======================================================
-         VIEW 2: EXPLORE — a list built from the fake data in data.js.
-         ======================================================= -->
     <section id="explore" data-view hidden>
-      <h1>Explore</h1>
-      <p class="muted">These examples are fake. They come from <code>data.js</code>.</p>
+      <div class="explore-heading">
+        <div>
+          <p class="eyebrow">The good-hair-day directory</p>
+          <h1>Find your stylist</h1>
+          <p class="lead">Explore independent hair artists who know and celebrate textured hair.</p>
+        </div>
+        <span class="explore-sparkle" aria-hidden="true">✳</span>
+      </div>
 
-      <label class="search">
-        <span>Search</span>
-        <input type="search" id="search-box" placeholder="Type to filter…">
-      </label>
+      <div class="filter-panel">
+        <label class="filter-field filter-wide">
+          <span>Style, hair type, or stylist</span>
+          <input type="search" id="search-box" placeholder="e.g. twist-out, 4C, locs">
+        </label>
+        <label class="filter-field">
+          <span>Your hair type</span>
+          <select id="hair-type-filter">
+            <option value="">Any hair type</option>
+            <option value="3A">3A</option>
+            <option value="3B">3B</option>
+            <option value="3C">3C</option>
+            <option value="4A">4A</option>
+            <option value="4B">4B</option>
+            <option value="4C">4C</option>
+          </select>
+        </label>
+        <label class="filter-field">
+          <span>Location</span>
+          <input type="search" id="location-filter" placeholder="City or neighbourhood">
+        </label>
+        <label class="filter-field">
+          <span>Maximum service price</span>
+          <select id="price-filter">
+            <option value="">Any price</option>
+            <option value="100">Up to $100</option>
+            <option value="150">Up to $150</option>
+            <option value="200">Up to $200</option>
+            <option value="250">Up to $250</option>
+          </select>
+        </label>
+        <label class="filter-field">
+          <span>Sort by</span>
+          <select id="sort-filter">
+            <option value="recommended">Recommended</option>
+            <option value="rating">Top rated</option>
+            <option value="price">Lowest price</option>
+          </select>
+        </label>
+        <button type="button" class="clear-filters" id="clear-filters">Clear filters</button>
+      </div>
 
-      <p class="muted" id="saved-count"></p>
-      <div class="grid" id="listing-grid"></div>
-      <p class="empty" id="empty-message" hidden>Nothing matches your search.</p>
+      <div class="results-heading">
+        <p id="results-count" aria-live="polite"></p>
+        <p class="results-note"><span aria-hidden="true">✦</span> Every texture has a place here</p>
+      </div>
+      <div class="stylist-grid" id="listing-grid"></div>
+      <p class="empty" id="empty-message" hidden>No stylists match those filters yet. Try a different style, location, or budget.</p>
+      <p class="saved-count" id="saved-count" aria-live="polite"></p>
     </section>
 
-    <!-- =======================================================
-         VIEW 3: ABOUT — your team and your story.
-         ======================================================= -->
     <section id="about" data-view hidden>
-      <h1>About us</h1>
-      <p>Tell the story of why your team started this company.</p>
-      <p>Use first names only, or no names at all — this site is public.</p>
+      <div class="about-hero">
+        <p class="eyebrow">A little more about us</p>
+        <h1>Finding your hair person should feel good, too.</h1>
+        <p class="lead">Me-Hairs brings textured-hair clients and knowledgeable hairstylists together, so finding care that feels right is a little easier.</p>
+      </div>
+      <div class="about-story">
+        <div class="story-mark" aria-hidden="true">M</div>
+        <div>
+          <h2>Rooted in understanding.</h2>
+          <p>Finding someone who knows your hair can be a journey. Me-Hairs is built around a simple idea: your hair type and the style you want should help you find the right stylist, not make the search harder.</p>
+          <p>Browse specialties, compare services and prices, and send an appointment request when someone feels like a good fit. This prototype uses fictional profiles and does not send real requests.</p>
+        </div>
+      </div>
     </section>
-
   </main>
 
-  <!-- Keep this footer. Your site must say it is a student project. -->
   <footer class="site-footer">
+    <a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true">M</span><span>Me-Hairs</span></a>
     <p>Student prototype for BSAD 281 at St. Francis Xavier University. Not a real company — all data is fictional.</p>
+    <a href="#about">Our story</a>
   </footer>
 
-  <!-- Scripts load in this order: data first, then the code that uses it. -->
+  <dialog class="booking-dialog" id="booking-dialog" aria-labelledby="booking-title">
+    <form id="booking-form">
+      <button class="dialog-close" id="close-booking" type="button" aria-label="Close appointment request">×</button>
+      <p class="eyebrow">Start a conversation</p>
+      <h2 id="booking-title">Request an appointment</h2>
+      <p class="dialog-intro" id="booking-stylist-name"></p>
+      <div id="booking-fields">
+        <label class="form-field">
+          <span>Choose a service</span>
+          <select id="booking-service" required></select>
+        </label>
+        <label class="form-field">
+          <span>Your first name</span>
+          <input id="booking-name" type="text" autocomplete="given-name" required placeholder="First name">
+        </label>
+        <label class="form-field">
+          <span>Preferred date</span>
+          <input id="booking-date" type="date" required>
+        </label>
+        <label class="form-field">
+          <span>Anything you'd like your stylist to know? <small>(optional)</small></span>
+          <textarea id="booking-notes" rows="3" placeholder="Share a little about the look you're after"></textarea>
+        </label>
+        <p class="prototype-note">This is a demo only. Your request will not be sent and no appointment or payment will be made.</p>
+        <button class="button booking-submit" type="submit">Preview request</button>
+      </div>
+      <div class="booking-confirmation" id="booking-confirmation" role="status" hidden>
+        <span class="confirmation-icon" aria-hidden="true">✓</span>
+        <h3>Looking good!</h3>
+        <p id="confirmation-message"></p>
+        <p class="prototype-note">This was only a preview. Nothing has been sent to the stylist.</p>
+        <button class="button booking-submit" id="done-booking" type="button">Done</button>
+      </div>
+    </form>
+  </dialog>
+
   <script src="data.js"></script>
   <script src="app.js"></script>
 </body>
